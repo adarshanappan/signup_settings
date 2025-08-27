@@ -11,7 +11,8 @@ import SwiftUI
 struct ApisChApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+//            ContentView()
+            AppleAuthentication()
         }
     }
 }
